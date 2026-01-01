@@ -1,4 +1,4 @@
-"""FastAPI application demonstrating ADK Bidi-streaming with WebSocket."""
+"""FastAPI application for Sri Lanka Tourist Guide with ADK Bidi-streaming."""
 
 import asyncio
 import json
@@ -34,7 +34,7 @@ logger = logging.getLogger(__name__)
 warnings.filterwarnings("ignore", category=UserWarning, module="pydantic")
 
 # Application name constant
-APP_NAME = "bidi-demo"
+APP_NAME = "sri-lanka-guide"
 
 # ========================================
 # Phase 1: Application Initialization (once at startup)
